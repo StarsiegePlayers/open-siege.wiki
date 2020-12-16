@@ -4,6 +4,6 @@ This wiki is intended to describe the various file formats used across various g
 
 The following pages are available:
 
-* [VOL](VOL.md)
-* [DTS](DTS.md)
+* [VOL](VOL)
+* [DTS](DTS)
 
