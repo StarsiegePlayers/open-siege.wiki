@@ -1,6 +1,6 @@
 ### VOL File Format
 
-Across most Dynamix games, the files with the VOL extension are highly prevalent, with certain games also having unique extensions which are also VOL files by nature.
+Across most Dynamix games, files with the VOL extension are highly prevalent, with certain games also having unique extensions which are also VOL files by nature.
 
 VOL is short for "volume", and volume files are intended to store resources for the game they belong to.
 
