@@ -8,19 +8,19 @@
   * [DTS](DTS)
   * [DT2](DTS)
 * Script files
-  * CS
-  * DSO
+  * [CS](CS)
+  * [DSO](DSO)
 * Palettes
   * [PAL](PAL)
   * [PPL](PAL)
   * [IPL](IPL)
 * Textures
-  * PNG
-  * JPG
+  * [PNG](PNG)
+  * [JPG](JPG)
   * [BMP](BMP)
   * [PBA](BMP)
 
 #### Engines
-* 3Space
-* Darkstar
-* Torque
+* [3Space](3space)
+* [Darkstar](darkstar)
+* [Torque](torque)

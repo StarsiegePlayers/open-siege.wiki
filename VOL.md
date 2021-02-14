@@ -15,6 +15,7 @@ Here is a list of variations of the VOL file format:
   * Each numbered file represented a portion of the volume that could then be put onto multiple disks, as needed.
 * DYN
   * Certain games had DYN files instead, which have the same binary layout as RMF, but with all of the segments all merged into one file.
+  * See [DYN](DYN) for more information.
 * VOL (Earthsiege branch)
 * VOL (Red Baron 2 branch)
   * The VOL files present in games such as Red Baron 2 and Pro Pilot are not the same as VOL files in games such as Earthsiege, however they have some elements which would appear in later iterations of the format.
