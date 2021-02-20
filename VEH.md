@@ -21,15 +21,16 @@ The contents contain references to the following fields, with IDs found in assoc
     * Skin - filename to a file in the skins folder
 
 ### See Also
+
 VEH files can also be embedded in any of the following files:
-    * [MIS files](MIS)
-    * [Save games](Starsiege save games)
+* [MIS files](MIS)
+* [Save games](Starsiege save games)
 
 Other files which contain LZ-Huffman compressed data:
-    * [Save games](Starsiege save games)
-    * [VOL files](VOL)
-    * [DTB files](DTB)
-    * [DIL files](DIL)
+* [Save games](Starsiege save games)
+* [VOL files](VOL)
+* [DTB files](DTB)
+* [DIL files](DIL)
 
 The core game engine:
-    * [Darkstar Game Engine](darkstar)
+* [Darkstar Game Engine](darkstar)
