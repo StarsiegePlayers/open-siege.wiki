@@ -12,7 +12,7 @@ a [DTF file](DTF).
 DTB files are typically embedded into [VOL files](VOL).
 
 Other files which contain LZ-Huffman compressed data:
-* [Save games](Starsiege save games)
+* [Save games](Starsiege%20save%20games)
 * [VOL files](VOL)
 * [VEH files](VEH)
 * [DIL files](DIL)
