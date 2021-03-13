@@ -10,21 +10,21 @@ This release is the foundation for new features to come, both for 3Space Studio 
 
 Here is a summary of all the new features added to 3Space Studio:
 
-    Support for browsing and extracting VOL, RBX, TBV and RMF files from various Dynamix games (DYN was supported but disabled due to several bugs which will be fixed in a later release).
-    Archives can be extracted in bulk, for quick access to all files of a supported game.
-    Starsiege mission (MIS) files are treated as archives and any herc/tank/flyer presets can be extracted.
-    Phoenix and Microsoft palette formats are supported for previewing and use with the bitmap viewer.
-    Phoenix and Microsoft bitmap formats can be viewed and customised, especially with palette remapping and exports (for Phoenix bitmaps). In future releases, more formats will be supported and more export options will be added.
-    For Earthsiege, the ability to play SFX files and convert them to WAV in bulk.
-    For Darkstar DTS files, the ability to convert files into OBJ (in bulk or for an individual file). For bulk conversions, the default frame of animation is used. For export of the currently viewed file, it uses the animation settings on-screen.
-    The first steps towards automated testing and continuous integration have been taken, so that new releases can be delivered more easily and frequently.
+* Support for browsing and extracting VOL, RBX, TBV and RMF files from various Dynamix games (DYN was supported but disabled due to several bugs which will be fixed in a later release).
+* Archives can be extracted in bulk, for quick access to all files of a supported game.
+* Starsiege mission (MIS) files are treated as archives and any herc/tank/flyer presets can be extracted.
+* Phoenix and Microsoft palette formats are supported for previewing and use with the bitmap viewer.
+* Phoenix and Microsoft bitmap formats can be viewed and customised, especially with palette remapping and exports (for Phoenix bitmaps). In future releases, more formats will be supported and more export options will be added.
+* For Earthsiege, the ability to play SFX files and convert them to WAV in bulk.
+* For Darkstar DTS files, the ability to convert files into OBJ (in bulk or for an individual file). For bulk conversions, the default frame of animation is used. For export of the currently viewed file, it uses the animation settings on-screen.
+* The first steps towards automated testing and continuous integration have been taken, so that new releases can be delivered more easily and frequently.
 
 Read the README for more information: https://github.com/matthew-rindel/3space-studio
 
 Requires the Visual C++ 2019 runtime:
 
-    https://aka.ms/vs/16/release/VC_redist.x86.exe
-    https://aka.ms/vs/16/release/VC_redist.x64.exe
+* https://aka.ms/vs/16/release/VC_redist.x86.exe
+* https://aka.ms/vs/16/release/VC_redist.x64.exe
 
 Some visuals to help you:
 https://www.thesiegehub.com/3space-studio-0-5-0-screenshots/
