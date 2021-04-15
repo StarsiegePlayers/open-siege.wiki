@@ -1,3 +1,9 @@
+#### Engines
+
+* [3Space](3space)
+* [Darkstar](darkstar)
+* [Torque](torque)
+
 #### Common Formats
 
 * Archives
@@ -29,9 +35,3 @@
 * Other
     * [VEH](VEH)
     * [Starsiege Save Games](Starsiege%20save%20games)
-
-#### Engines
-
-* [3Space](3space)
-* [Darkstar](darkstar)
-* [Torque](torque)
