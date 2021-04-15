@@ -26,10 +26,12 @@
     * Metaltech: Earthsiege
     * Command: Aces of the Deep
     * Earthsiege 2
+* 3Space 2.5
     * Silent Thunder: A-10 Tank Killer 2
     * Red Baron 2
     * Pro Pilot '98
     * Red Baron 3D
+    * Curse You! Red Baron
     * Pro Pilot '99
 * 3Space 3.0 aka Darkstar
     * See [Darkstar Game Engine](darkstar)
