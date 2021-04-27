@@ -10,6 +10,10 @@ No special command line options required for the EXEs to work.
 
 For GO or DBSIM to work without running ESCD, run them with -eggplant
 
+### Earthsiege 2
+* Shell: VSHELL.EXE
+* Sim: DBSIM.EXE
+
 ### A-10 Tank Killer 1.0
 * Shell: PS.EXE
 * Sim: A.EXE
@@ -22,6 +26,12 @@ Command line unknown.
 
 For A or PS to work without running A10.COM, run them with nlkle
 PS will crash, complaining about memory issues.
+
+### Red Baron
+* Shell: PS.EXE
+* Sim: RB.EXE
+
+Command line unknown.
 
 ### Aces of the Pacific
 * Shell: PS.EXE
@@ -37,8 +47,8 @@ PS will crash, complaining about memory issues.
 For E or PS to work without running AOE.COM, run them with nlkle
 Both crash with just those parameters when trying to start the game.
 
-### Red Baron
-* Shell: PS.EXE
-* Sim: RB.EXE
+### Aces of the Deep
+* Shell: SHELL\PS.EXE
+* Sim: SIM\SUBSIM.EXE
 
-Command line unknown
+No special command line options required for the EXEs to work.
