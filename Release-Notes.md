@@ -1,3 +1,16 @@
+# 3Space Studio 0.5.3 Release
+Many bugs fixed introduced with 0.5.2 (and possibly 0.5.1). Opening palettes or other files shouldn't cause crashes to the desktop.
+
+Some additional features were added, such as:
+* The ability to search for a file inside of the volume view.
+* When saving a default palette, it gets persisted to a settings file (assists with bulk exports).
+* The ability to convert all bitmap files in a workspace to Windows BMP format.
+* Minor UI improvements to the bitmap view
+
+# 3Space Studio 0.5.2 Release
+All projects merged together. This release was a test to ensure AppVeyor worked as expected.
+It is very buggy and it is advised to skip to 0.5.3
+
 # 3Space Studio 0.5.1 Release
 Configured automated builds using AppVeyor, with new tags being used to create GitHub releases based off of the artifacts of an AppVeyor build.
 
