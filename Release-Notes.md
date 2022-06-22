@@ -1,4 +1,4 @@
-# 3Space Studio 0.5.4 Release (planned)
+# 3Space Studio 0.5.4 Release (pending)
 Features planned to be worked on for this release:
 * unvol.exe to support all volume formats supported in 3Space Studio (currently only Darkstar Volumes are supported).
 * "Close other tabs", "Close tabs to the left" and "Close tabs to the right" context menu for tabs.
