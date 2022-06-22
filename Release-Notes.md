@@ -1,3 +1,10 @@
+# 3Space Studio 0.5.4 Release (planned)
+Features planned for this release:
+* unvol.exe to support all volume formats supported in 3Space Studio (currently only Darkstar Volumes are supported).
+* "Close other tabs", "Close tabs to the left" and "Close tabs to the right" context menu for tabs.
+* A new Material view to see the contents of Darkstar DML files.
+* The ability to set image palettes in bulk.
+
 # 3Space Studio 0.5.3 Release
 Many bugs fixed introduced with 0.5.2 (and possibly 0.5.1). Opening palettes or other files shouldn't cause crashes to the desktop.
 
