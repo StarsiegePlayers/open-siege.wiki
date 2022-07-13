@@ -12,6 +12,10 @@ Features planned to be worked on for this release:
     * The ability to set image palettes in bulk.
     * File search under the file type filter above the tree view.
     * Opening ZIP files in the Volume view.
+    * Opening of CLN files in the Volume view, enabling support for exploring and extracting:
+        * Uprising: Join or Die
+        * Uprising 2: Lead and Destroy
+        * Gulf War: Operation Desert hammer
     * Opening of WAV, OGG and FLAC files in the Sound view.
     * Opening of PNG, JPG and GIF files in the Bitmap view.
     * Additional controls when viewing images in Bitmap view (such as vertical flipping).
