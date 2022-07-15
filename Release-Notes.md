@@ -1,12 +1,13 @@
 # 3Space Studio 0.5.5 Release (pending)
 Features planned to be worked on for this release:
 * Entire project
+   * Linux support targeting newest Ubuntu LTS releases
    * AppVeyor Linux builds
 
 # 3Space Studio 0.5.4 Release (pending)
 Features planned to be worked on for this release:
 * 3Space Studio
-    * unvol.exe to support all volume formats supported in 3Space Studio (currently only Darkstar Volumes are supported).
+    * Fixed UI issues such "open in new tab" and DTS view shortcuts not working.
     * "Close other tabs", "Close tabs to the left" and "Close tabs to the right" context menu for tabs.
     * A new Material view to see the contents of Darkstar DML files.
     * The ability to set image palettes in bulk.
@@ -21,6 +22,17 @@ Features planned to be worked on for this release:
     * Opening of WAV, OGG and FLAC files in the Sound view.
     * Opening of PNG, JPG and GIF files in the Bitmap view.
     * Additional controls when viewing images in Bitmap view (such as vertical flipping).
+* CLI Tools
+    * unvol.exe to support all volume formats supported in 3Space Studio (currently only Darkstar Volumes are supported).      
+* lib3space
+   * File format support:
+      * Archive files:
+         * ZIP
+         * CLN
+         * ATD
+     * Other new formats are in the UI only because:
+        * SFML is used to load the files.
+        * SFML is intentionally not added as a dependency to lib3space.
 
 # 3Space Studio 0.5.3 Release
 Many bugs fixed introduced with 0.5.2 (and possibly 0.5.1). Opening palettes or other files shouldn't cause crashes to the desktop.
