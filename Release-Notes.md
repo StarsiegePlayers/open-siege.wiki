@@ -16,6 +16,8 @@ Features planned to be worked on for this release:
         * Uprising: Join or Die
         * Uprising 2: Lead and Destroy
         * Gulf War: Operation Desert hammer
+    * Opening of ATD files in the Volume view, enabling support for exploring and extracting:
+        * Die by the Sword
     * Opening of WAV, OGG and FLAC files in the Sound view.
     * Opening of PNG, JPG and GIF files in the Bitmap view.
     * Additional controls when viewing images in Bitmap view (such as vertical flipping).
