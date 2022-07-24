@@ -3,6 +3,8 @@ Features planned to be worked on for this release:
 * Entire project
    * Linux support targeting newest Ubuntu LTS releases
    * AppVeyor Linux builds
+* 3Space Studio
+    * Additional controls when viewing images in Bitmap view (such as vertical flipping).
 
 # 3Space Studio 0.5.4 Release (pending)
 Features planned to be worked on for this release:
@@ -21,7 +23,6 @@ Features planned to be worked on for this release:
         * Die by the Sword
     * Opening of WAV, OGG and FLAC files in the Sound view.
     * Opening of PNG, JPG and GIF files in the Bitmap view.
-    * Additional controls when viewing images in Bitmap view (such as vertical flipping).
 * CLI Tools
     * unvol.exe to support all volume formats supported in 3Space Studio (currently only Darkstar Volumes are supported).      
 * lib3space
