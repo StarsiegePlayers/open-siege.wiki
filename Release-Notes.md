@@ -14,7 +14,8 @@ Features planned to be worked on for this release:
 # Open Siege 0.6.1 Release (pending)
 Features planned to be worked on for this release:
 * Entire project
-   * Linux support targeting newest Ubuntu LTS releases
+   * Linux support targeting newest Ubuntu LTS releases.
+   * Packages to use conan editable command.
 * 3Space Studio
    * New UI to list all input devices in system with ability to store data in JSON files.
 
