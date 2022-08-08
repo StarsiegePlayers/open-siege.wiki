@@ -1,17 +1,29 @@
-# 3Space Studio 0.5.5 Release (pending)
+# Open Siege 0.6.3 Release (pending)
+Features planned to be worked on for this release:
+* Darkstar Extender
+   * Silent Thunder: A-10 Tank Killer 2 to launch without issue on modern Windows installs.
+
+# Open Siege 0.6.2 Release (pending)
+Features planned to be worked on for this release:
+* 3Space Studio
+   * Additional controls when viewing images in Bitmap view (such as vertical flipping).
+   * A new Material view to see the contents of Darkstar DML files.
+* Darkstar Extender
+   * Earthsiege 2 to launch without issue on modern Windows installs.
+
+# Open Siege 0.6.1 Release (pending)
 Features planned to be worked on for this release:
 * Entire project
    * Linux support targeting newest Ubuntu LTS releases
-   * AppVeyor Linux builds
 * 3Space Studio
-    * Additional controls when viewing images in Bitmap view (such as vertical flipping).
+   * New UI to list all input devices in system with ability to store data in JSON files.
 
-# 3Space Studio 0.5.4 Release (pending)
+# Open Siege 0.6.0 Release (pending)
 Features planned to be worked on for this release:
 * 3Space Studio
     * Fixed UI issues such "open in new tab" and DTS view shortcuts not working.
     * "Close other tabs", "Close tabs to the left" and "Close tabs to the right" context menu for tabs.
-    * A new Material view to see the contents of Darkstar DML files.
+    * Add section for DTS files to see material data.
     * The ability to set image palettes in bulk.
     * File search under the file type filter above the tree view.
     * Opening ZIP files in the Volume view.
@@ -35,7 +47,7 @@ Features planned to be worked on for this release:
         * SFML is used to load the files.
         * SFML is intentionally not added as a dependency to lib3space.
 
-# 3Space Studio 0.5.3 Release
+# Open Siege 0.5.3 Release
 Many bugs fixed introduced with 0.5.2 (and possibly 0.5.1). Opening palettes or other files shouldn't cause crashes to the desktop.
 
 Some additional features were added, such as:
@@ -44,7 +56,7 @@ Some additional features were added, such as:
 * The ability to convert all bitmap files in a workspace to Windows BMP format.
 * Minor UI improvements to the bitmap view
 
-# 3Space Studio 0.5.2 Release
+# Open Siege 0.5.2 Release
 All projects merged together. This release was a test to ensure AppVeyor worked as expected.
 It is very buggy and it is advised to skip to 0.5.3
 
