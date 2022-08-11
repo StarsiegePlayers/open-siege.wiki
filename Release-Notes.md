@@ -19,7 +19,7 @@ Features planned to be worked on for this release:
 * 3Space Studio
    * New UI to list all input devices in system with ability to store data in JSON files.
 
-# Open Siege 0.6.0 Release (pending)
+# Open Siege 0.6.0 Release
 Features planned to be worked on for this release:
 * 3Space Studio
     * Fixed UI issues such "open in new tab" and DTS view shortcuts not working.
