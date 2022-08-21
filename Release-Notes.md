@@ -1,24 +1,31 @@
-# Open Siege 0.6.5 Release (pending)
+# Open Siege 0.6.6 Release (pending)
 Features planned to be worked on for this release:
-* 3Space Studio
-   * Additional controls when viewing images in Bitmap view (such as vertical flipping).
-   * A new Material view to see the contents of Darkstar DML files.
+* Entire project
+   * Packages to use conan editable command.
+   * Fix compiler warnings across all supported platforms.
+   * Build pipelines for generating Ubuntu 20.04 (and other LTS based) releases.
 
-# Open Siege 0.6.4 Release (pending)
+# Open Siege 0.6.5 Release (pending)
 Features planned to be worked on for this release:
 * Darkstar Extender
    * Silent Thunder: A-10 Tank Killer 2 to launch without issue on modern Windows installs.
 
-# Open Siege 0.6.3 Release (pending)
+
+# Open Siege 0.6.4 Release (pending)
 Features planned to be worked on for this release:
 * Darkstar Extender
    * Earthsiege 2 to launch without issue on modern Windows installs.
 
+# Open Siege 0.6.3 Release (pending)
+Features planned to be worked on for this release:
+* Siege Input
+   * Add profiles for various input devices to be supported by Siege Input.
+   * Improve the internal profile format by adding support for higher level descriptions of button layouts.
+
 # Open Siege 0.6.2 Release (pending)
 Features planned to be worked on for this release:
 * Entire project
-   * Linux support targeting newest Ubuntu LTS releases.
-   * Packages to use conan editable command.
+   * Linux support targeting Ubuntu 20.04 LTS when compiling the project from source.
 
 # Open Siege 0.6.1 Release (pending)
 Features planned to be worked on for this release:
