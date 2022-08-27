@@ -21,6 +21,7 @@ Features planned to be worked on for this release:
 * Siege Input
    * Add profiles for various input devices to be supported by Siege Input.
    * Improve the internal profile format by adding support for higher level descriptions of button layouts.
+   * Multiple window/viewport support added on Windows.
 
 # Open Siege 0.6.2 Release (pending)
 Features planned to be worked on for this release:
